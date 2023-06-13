@@ -21,7 +21,7 @@
 * Logged in users can update their "Watchlist/Queue" list by watching the movie, moving that movie to "Recently Watched" list.
 * Logged in users can delete movies from their "Watchlist/Queue".
 
-## 4. Playlist
+## 5. Playlist
 * Logged in users can create a new "Playlist" of movies that's personally categorized as they wish.
 * Logged in users can view all their Playlists on their profile page.
 * Logged in users can delete Playlists from their profile page.
