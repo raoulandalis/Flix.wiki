@@ -145,8 +145,8 @@
     * I can create a customized list of movies i.e. "Do not watch", "Must See", "Rom-Coms"
       * So that I can share which playlists are good for certain situations.
 
-### Adding Movies
-* As a logged-in user, I want to be able to add movies to the watchlist/queue.
-  * When I'm on /users/:id page,
-    * I can find a movie in the database using a dropdown and click a "Add Movie" button to submit my movie.
-      * So that I can share which movies I have queued to watch.
+### Deleting Playlists
+* As a logged-in user, I want to be able to delete my own playlists.
+  * When I'm viewing /users/:id/ page and I have previously added a playlist:
+    * I can click on a "Delete" button next to the playlist to remove it.
+      * So that I can remove a playlist if I change my mind or decide I don't like it.
