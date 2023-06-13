@@ -14,7 +14,7 @@
 
 ![image](https://github.com/raoulandalis/Flix/assets/120342156/5b221fad-e062-4e72-9c57-3a7221f7c5bf)
 
-## Pro
+## Profile
 
 ![image](https://github.com/raoulandalis/Flix/assets/120342156/dc0d43bc-6460-4d66-994c-0b7a27d5a389)
 file
