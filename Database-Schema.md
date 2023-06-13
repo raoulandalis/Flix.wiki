@@ -3,8 +3,6 @@
 
 ### posts
 `user_id` references `users.id`
-### post_images
-`post_id` references `posts.id`
 ### reviews
 `user_id` references `users.id`
 `post_id` references `posts.id`
