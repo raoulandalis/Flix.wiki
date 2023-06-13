@@ -13,4 +13,5 @@
 `user_id` references `users.id`
 `post_id` references `posts_id`
 
-![image](https://github.com/raoulandalis/Flix/assets/120342156/3f167346-b9c0-4c13-907c-119eec217abe)
+![](https://cdn.discordapp.com/attachments/1067973125603590234/1118017203577557002/image.png)
+
