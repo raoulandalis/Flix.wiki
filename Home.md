@@ -1,1 +1,1 @@
-Welcome to the Capstone wiki!
+Welcome to the Flix wiki!
